@@ -1,0 +1,38 @@
+*{box-sizing:border-box}body{margin:0;min-height:100vh;overflow-x:hidden;color:#f6e7c9;font:17px/1.5 Nunito,sans-serif;background:radial-gradient(circle at 50% 30%,#7a2431,#2b0d12 75%) fixed}
+main{max-width:760px;margin:auto;padding:64px 16px 32px;text-align:center}h1,h2,h3{font-family:'Mountains of Christmas',cursive;line-height:1.2}
+button,input,textarea,select{font:inherit;border-radius:10px;border:1px solid #e9b44c;padding:10px 14px;min-height:44px}
+button{background:#143d2b;color:#f6e7c9;cursor:pointer}button[aria-pressed=true]{background:#e9b44c;color:#2b0d12}button:disabled{opacity:.6}
+.cta{background:#e9b44c;color:#2b0d12;font-weight:700;border-radius:99px;margin:8px;padding:12px 28px}.sticky{position:sticky;bottom:12px}
+nav{position:fixed;top:8px;right:8px;display:flex;gap:6px;z-index:5;font-size:13px}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:4}.snow i{position:absolute;top:-8px;width:5px;height:5px;border-radius:50%;background:#fff;opacity:.7;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(30px,105vh)}}
+.window{width:200px;height:150px;margin:auto;border:10px solid #4a2c1a;border-radius:90px 90px 4px 4px;background:linear-gradient(#8fb8d8,#ffe2a8);font-size:48px}
+.bed{font-size:90px}.bed span{font-size:36px}.lid{position:fixed;inset:0;background:#ffe9bd;z-index:9}
+.room{position:relative;height:280px;border-radius:16px;overflow:hidden;background:linear-gradient(#5b3320 75%,#3a2012 75%)}
+.fire{position:absolute;left:5%;bottom:20px;font-size:54px;border:14px solid #8d4a35;border-bottom:0;animation:flick .5s infinite alternate}
+@keyframes flick{to{filter:brightness(1.4)}}
+.pine{position:absolute;right:4%;bottom:10px;font-size:130px;line-height:1}.pine small{display:block;font-size:28px}
+.track{position:absolute;left:0;right:165px;bottom:8px;height:182px}.santa{position:absolute;bottom:0;width:165px;display:flex;align-items:flex-end}
+.bag{font-size:36px;background:none;border:0;padding:0;margin:0 0 30px -10px;width:60px;touch-action:manipulation}
+.run .leg{animation:step .25s infinite alternate}.run .b{animation-direction:alternate-reverse}@keyframes step{from{transform:translateY(-7px)}to{transform:translateY(0)}}
+progress{width:100%;height:18px;accent-color:#e9b44c}
+.burst{height:240px;display:grid;place-items:center;font-size:40px}.burst span{grid-area:1/1}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{height:200px;padding:0;border:0;background:none;perspective:800px}.inner{display:grid;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.open .inner{transform:rotateY(180deg)}.front,.back{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:12px;border:3px double #e9b44c;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:10px;font-size:40px}
+.front b{font-size:15px}.back{transform:rotateY(180deg);background:#f6e7c9;color:#2b0d12;font-size:14px}
+.d0 .front{background:#143d2b}.d1 .front{background:#7a1f2e}.d2 .front{background:#4a2c1a}.d3 .front{background:repeating-linear-gradient(45deg,#1f5c3f 0 12px,#7a1f2e 12px 24px)}
+.tree{width:100%;max-height:70vh}.blink{animation:blink 1.6s infinite alternate}@keyframes blink{to{opacity:.25}}
+.swing{cursor:pointer;transform-box:fill-box;transform-origin:top center;animation:swing 2s ease-in-out infinite alternate}@keyframes swing{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.modal{position:fixed;inset:0;z-index:8;background:#000a;display:grid;place-items:center;padding:16px;overflow:auto}
+.paper{background:#f6e7c9;color:#2b0d12;border-radius:16px;padding:20px;width:min(360px,100%);display:flex;flex-direction:column;gap:8px;overflow-wrap:anywhere}
+.paper label{display:flex;flex-direction:column;text-align:left}
+.preview{width:110px;height:110px;border-radius:50%;margin:auto;display:grid;place-items:center;padding:8px;overflow:hidden;font-weight:700;color:#fff;text-shadow:0 1px 3px #000}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.trap{position:absolute;left:-9999px}
+main{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.room,.grid,.tree,progress{width:100%;flex-shrink:0}.burst{width:100%}
+h1{font-size:clamp(34px,8vw,52px)}h2{font-size:clamp(28px,6vw,40px)}h3{font-size:30px;margin:0}.cta{font:700 22px 'Mountains of Christmas',cursive}
+.letter-note,.letter p{font:21px/1.5 'Berkshire Swash',cursive}.letter-note{color:#ffd773;border:2px dashed #e9b44c;border-radius:14px;padding:12px 18px}
+.letter{border:8px double #a51d2d;text-align:center}
